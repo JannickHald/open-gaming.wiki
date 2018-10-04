@@ -1,1 +1,1 @@
-**Nyheder: ** Intet nyt at rapportere
+Nyheder: Intet nyt at rapportere

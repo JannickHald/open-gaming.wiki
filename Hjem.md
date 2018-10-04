@@ -1,0 +1,1 @@
+Velkommen til vores wiki-side herinde vil du finde information omkring de forskellige programmer og andet.
